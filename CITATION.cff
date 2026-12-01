@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Statistical Analysis Code for Lifetime Nonfatal Overdose Study"
+type: software
+authors:
+  - family-names: "Heydari"
+    given-names: "Masoumeh"
+  - family-names: "Hassanzadeh"
+    given-names: "Gholamreza"
+version: "1.0.0"
+repository-code: "https://github.com/Maheyda/overdose-statistical-analysis"
